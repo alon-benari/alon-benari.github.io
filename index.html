@@ -25,7 +25,7 @@
     --mono:'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace;
   }
   *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
+  html{scroll-behavior:smooth;scroll-padding-top:80px}
   body{background-color:var(--bg);color:var(--text);font-family:var(--sans);font-weight:400;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
   a{color:inherit;text-decoration:none}
   body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
@@ -95,6 +95,17 @@
   .about .body p{font-size:19px;font-weight:300;color:#cdd4df;margin-bottom:24px;max-width:760px}
   .about .body p:first-child{font-family:var(--serif);font-size:28px;line-height:1.4;color:var(--text);font-weight:300}
   .about .body p:first-child em{color:var(--accent)}
+
+  /* OPERATIONS */
+  .ops{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line)}
+  .op{display:grid;grid-template-columns:64px 1fr;gap:22px;padding:34px 28px 34px 0;border-bottom:1px solid var(--line);transition:background .3s}
+  .op:nth-child(odd){border-right:1px solid var(--line)}
+  .op:nth-child(even){padding-left:36px}
+  .op:hover{background:rgba(170,215,255,.06)}
+  .op:last-child:nth-child(odd){grid-column:1/-1;border-right:none}
+  .op svg{width:44px;height:44px;stroke:var(--accent);fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+  .op h4{font-family:var(--serif);font-weight:500;font-size:23px;line-height:1.25;margin-bottom:8px}
+  .op p{color:var(--muted);font-size:15.5px}
 
   /* EDGE CARDS */
   .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
@@ -183,6 +194,7 @@
     .row{grid-template-columns:1fr;gap:10px}
     .row .out{text-align:left}
     .creds-grid{grid-template-columns:1fr 1fr}
+    .ops{grid-template-columns:1fr}.op:nth-child(odd){border-right:none}.op:nth-child(even){padding-left:0}
     #net{opacity:.35;width:100%;right:0}
   }
   @media (max-width:680px){
@@ -192,6 +204,7 @@
     .metric{border-right:1px solid var(--line)!important;border-bottom:1px solid var(--line)}
     .metric:nth-child(2n){border-right:none!important}
     .cards,.apps,.talks,.research,.creds-grid{grid-template-columns:1fr}
+    .op{grid-template-columns:44px 1fr;gap:16px;padding-right:0}.op svg{width:36px;height:36px}
     section{padding:84px 0}
   }
   @media (prefers-reduced-motion:reduce){
@@ -207,12 +220,13 @@
     <a href="#top" class="brand">Alon Ben-Ari<span>.</span></a>
     <div class="navlinks">
       <a href="#about">About</a>
+      <a href="#ops">Operations</a>
       <a href="#edge">Edge</a>
       <a href="#impact">Impact</a>
       <a href="#built">Built</a>
       <a href="#talks">Talks</a>
       <a href="#research">Research</a>
-      <a class="btn" href="https://github.com/alon-benari/Resume_CV/blob/main/AlonBenAriCoverCV20241031.pdf" target="_blank" rel="noopener">Resume</a>
+      <a class="btn" href="resume.html">Resume</a>
     </div>
   </div>
 </nav>
@@ -231,7 +245,7 @@
       <span>MSc Biomedical Informatics, Stanford</span>
     </div>
     <div class="cta reveal d4">
-      <a class="btn solid" href="https://github.com/alon-benari/Resume_CV/blob/main/AlonBenAriCoverCV20241031.pdf" target="_blank" rel="noopener">View resume &rarr;</a>
+      <a class="btn solid" href="resume.html">View resume &rarr;</a>
       <a class="btn" href="mailto:alon.benari@gmail.com">Get in touch</a>
     </div>
   </div>
@@ -271,17 +285,34 @@
   </div>
 </section>
 
+<section id="ops" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-num reveal">02 / Operations</div>
+      <h2 class="reveal d1">Running the <em>clinical technology</em> of a health care system.</h2>
+    </div>
+    <div class="ops">
+      <div class="op reveal"><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="6" y="5" width="32" height="34" rx="2"/><path d="M12 14h20M12 21h14M12 28h9"/><path d="M28 30l4 4 7-8"/></svg><div><h4>EMR workflow optimization</h4><p>Streamlining how clinicians document, order and find information in the electronic medical record.</p></div></div>
+      <div class="op reveal d1"><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="4" y="8" width="11" height="9" rx="1.5"/><rect x="29" y="8" width="11" height="9" rx="1.5"/><rect x="16.5" y="28" width="11" height="9" rx="1.5"/><path d="M15 12.5h14M9.5 17v7h12.5v4M34.5 17v7H22"/></svg><div><h4>Workflow design</h4><p>Redesigning clinical and administrative processes end to end before any technology is chosen.</p></div></div>
+      <div class="op reveal"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M6 38h32"/><rect x="9" y="26" width="6" height="12"/><rect x="19" y="19" width="6" height="19"/><rect x="29" y="11" width="6" height="27"/><path d="M8 18l9-7 7 4 12-9M30 6h6v6"/></svg><div><h4>Fiscal revenue optimization</h4><p>Optimizing revenue and resource allocation across the health care system.</p></div></div>
+      <div class="op reveal d1"><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="5" y="8" width="34" height="22" rx="2"/><path d="M16 36h12M22 30v6"/><circle cx="22" cy="17" r="4"/><path d="M15 26c1.5-3 4-4 7-4s5.5 1 7 4"/></svg><div><h4>Telehealth across specialties</h4><p>Telehealth coordinated with primary and specialty care, including tele&#8209;retinal imaging for remote eye assessment, remote optometry prescriptions and tele&#8209;dermatology.</p></div></div>
+      <div class="op reveal"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M6 9h32v20H18l-8 7v-7H6z"/><rect x="17" y="16" width="10" height="8" rx="1"/><path d="M19 16v-2.5a3 3 0 016 0V16"/></svg><div><h4>Secure messaging</h4><p>Secure communication between patients and care teams, and among clinicians.</p></div></div>
+      <div class="op reveal d1"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M15 13l-9 9 9 9M29 13l9 9-9 9M25 8l-6 28"/></svg><div><h4>Custom-fit software solutions</h4><p>When off-the-shelf tools don't fit, purpose-built software designed around the workflow.</p></div></div>
+    </div>
+  </div>
+</section>
+
 <section id="edge" style="padding-top:20px">
   <div class="wrap">
     <div class="sec-head">
-      <div class="sec-num reveal">02 / The Edge</div>
+      <div class="sec-num reveal">03 / The Edge</div>
       <h2 class="reveal d1">What is <em>rare</em> about this profile.</h2>
     </div>
     <div class="cards">
       <div class="card reveal"><div class="n">01</div><h3>A physician who ships code</h3><p>He doesn't just specify tools. He builds and deploys them in production across a large federal health system.</p></div>
       <div class="card reveal d1"><div class="n">02</div><h3>Simulation and operations research</h3><p>Agent-based and discrete-event models (Mesa, SimPy, NetLogo) applied to staffing, patient flow and access to care.</p></div>
       <div class="card reveal d2"><div class="n">03</div><h3>Network science for access</h3><p>A study across the entire Veterans Health Administration found scaling laws in referral networks, and it produced a patent on estimating access times.</p></div>
-      <div class="card reveal"><div class="n">04</div><h3>Governance with funding authority</h3><p>Voting member of the VHA Data Governance Council and the board that authorizes enterprise data and analytics funding. Oversees the VERA resource allocation model.</p></div>
+      <div class="card reveal"><div class="n">04</div><h3>Governance with funding authority</h3><p>Voting member of the VHA Data Governance Council and the board that authorizes enterprise data and analytics funding. Oversees how funding is allocated across the health care system.</p></div>
       <div class="card reveal d1"><div class="n">05</div><h3>Clinical AI before it was mainstream</h3><p>Text mining of EMRs to predict suicidal behavior in 2015, a best paper award winner. He now builds and publishes on multi-agent AI in healthcare.</p></div>
       <div class="card reveal d2"><div class="n">06</div><h3>Security minded</h3><p>Trained at a military computing and cyber defense center. Invited speaker at healthcare cybersecurity summits and at AIMed.</p></div>
     </div>
@@ -291,7 +322,7 @@
 <section class="impact" id="impact">
   <div class="wrap">
     <div class="sec-head">
-      <div class="sec-num reveal">03 / Impact</div>
+      <div class="sec-num reveal">04 / Impact</div>
       <h2 class="reveal d1">Built, deployed, <em>measured.</em></h2>
     </div>
     <div class="rows">
@@ -308,7 +339,7 @@
 <section id="built">
   <div class="wrap">
     <div class="sec-head">
-      <div class="sec-num reveal">04 / Built &amp; Deployed</div>
+      <div class="sec-num reveal">05 / Built &amp; Deployed</div>
       <h2 class="reveal d1">Not prototypes. <em>Production.</em></h2>
     </div>
     <p class="reveal" style="color:var(--muted);font-size:18px;max-width:760px;margin:-28px 0 48px">Applications he designed, built and deployed inside a large enterprise health care system.</p>
@@ -326,7 +357,7 @@
 <section id="talks">
   <div class="wrap">
     <div class="sec-head">
-      <div class="sec-num reveal">05 / Talks &amp; Media</div>
+      <div class="sec-num reveal">06 / Talks &amp; Media</div>
       <h2 class="reveal d1">On stage and <em>on the record.</em></h2>
     </div>
     <div class="talks">
@@ -374,7 +405,7 @@
 <section id="research" style="padding-top:40px">
   <div class="wrap">
     <div class="sec-head">
-      <div class="sec-num reveal">06 / Research &amp; IP</div>
+      <div class="sec-num reveal">07 / Research &amp; IP</div>
       <h2 class="reveal d1">Ideas that became <em>evidence.</em></h2>
     </div>
     <div class="research">
@@ -407,7 +438,7 @@
 <section style="padding-top:20px">
   <div class="wrap">
     <div class="sec-head">
-      <div class="sec-num reveal">07 / Credentials</div>
+      <div class="sec-num reveal">08 / Credentials</div>
       <h2 class="reveal d1">Foundations.</h2>
     </div>
     <div class="creds-grid">
@@ -436,7 +467,7 @@
 
 <section class="contact" id="contact">
   <div class="wrap">
-    <div class="sec-num reveal">08 / Contact</div>
+    <div class="sec-num reveal">09 / Contact</div>
     <h2 class="reveal d1">Let's build what <em>healthcare needs next.</em></h2>
     <p class="reveal d2">Open to conversations on executive roles in clinical informatics, health AI, digital health and clinical technology strategy.</p>
     <div class="cta reveal d3">
