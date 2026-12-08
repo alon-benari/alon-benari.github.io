@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resume | Alon Ben-Ari, MD, MSc</title>
+<meta name="claude:search" content="The full resume and curriculum vitae of a physician executive in clinical informatics, shown as a web page. Readers scan leadership experience, appointments, education, patents, publications and talks, or print it. Metallic blue design with gold accents and a sticky section menu; prints as black on white. Also known as a CV page or online resume.">
+<meta name="description" content="Resume and CV of Alon Ben-Ari, MD, MSc: Chief Medical Information Officer, clinical informatics and health AI leader.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0a1d3a;--line:rgba(170,210,255,.16);--tile:rgba(7,22,46,.55);
+    --text:#eef4fb;--muted:#a3b7cf;--accent:#e0b25a;--accent2:#9fd6ff;
+    --serif:'Fraunces',Georgia,'Times New Roman',serif;
+    --sans:'Inter',-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+    --mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;min-width:0}
+  html{scroll-behavior:smooth;scroll-padding-top:130px}
+  body{background-color:var(--bg);color:var(--text);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+  body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:
+    linear-gradient(115deg,transparent 20%,rgba(190,225,255,.10) 32%,rgba(255,255,255,.04) 36%,transparent 46%),
+    linear-gradient(115deg,transparent 58%,rgba(170,215,255,.08) 70%,transparent 80%),
+    repeating-linear-gradient(90deg,rgba(255,255,255,.012) 0 1px,transparent 1px 3px),
+    linear-gradient(135deg,#06142b 0%,#0d2a54 18%,#1c4f8c 34%,#0f3061 48%,#0a2147 62%,#1a4a85 80%,#0b2245 100%)}
+  body>*{position:relative;z-index:1}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 32px}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+  /* top bar */
+  .top{position:sticky;top:0;z-index:20;background:rgba(8,26,54,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+  .brand{font-family:var(--serif);font-size:19px;font-weight:500}
+  .brand span{color:var(--accent)}
+  .actions{display:flex;gap:10px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border:1px solid var(--accent);color:var(--accent);font-size:12.5px;letter-spacing:1.4px;text-transform:uppercase;font-weight:500;background:none;cursor:pointer;font-family:var(--sans);transition:all .25s}
+  .btn:hover{background:var(--accent);color:#0a0a0a}
+  .btn.solid{background:var(--accent);color:#0a0a0a}
+  .btn.solid:hover{background:transparent;color:var(--accent)}
+  .toc{border-top:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+  .toc::-webkit-scrollbar{display:none}
+  .toc .wrap{display:flex;gap:24px;height:46px;align-items:center;white-space:nowrap}
+  .toc a{flex:none;font-size:12.5px;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted)}
+  .toc a:hover{color:var(--text)}
+
+  /* header */
+  header.hd{padding:64px 0 40px}
+  .hd h1{font-family:var(--serif);font-weight:300;font-size:clamp(40px,6vw,68px);line-height:1.02;letter-spacing:-1px}
+  .hd h1 em{font-style:normal;color:var(--accent)}
+  .hd .tag{font-family:var(--serif);font-style:italic;font-size:clamp(19px,2.2vw,24px);color:#cdd9e8;margin-top:16px;font-weight:300}
+  .hd .contact{margin-top:24px;display:flex;flex-wrap:wrap;gap:10px 26px;font-size:15px;color:var(--muted)}
+  .hd .contact a{color:var(--text);border-bottom:1px solid rgba(224,178,90,.5)}
+  .hd .contact a:hover{color:var(--accent)}
+
+  /* sections */
+  section{padding:40px 0;border-top:1px solid var(--line)}
+  h2{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.1;margin-bottom:26px}
+  h2 em{font-style:italic;color:var(--accent)}
+  h3{font-family:var(--sans);font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--accent2);font-weight:500;margin:30px 0 14px}
+  h3:first-of-type{margin-top:0}
+
+  .comp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+  .comp>div{background:var(--tile);padding:24px 24px 22px}
+  .comp h4{font-family:var(--serif);font-weight:500;font-size:20px;margin-bottom:12px;color:var(--accent)}
+  .chips{display:flex;flex-wrap:wrap;gap:7px}
+  .chips span{font-size:13px;padding:5px 10px;border:1px solid var(--line);color:#cdd9e8}
+
+  .job{display:grid;grid-template-columns:180px minmax(0,1fr);gap:30px;padding:22px 0;border-bottom:1px solid var(--line)}
+  .job:last-child{border-bottom:none}
+  .when{font-family:var(--mono);font-size:13px;color:var(--muted);padding-top:4px;white-space:nowrap}
+  .job h4{font-family:var(--serif);font-weight:500;font-size:21px;line-height:1.3}
+  .job .org{color:var(--accent2);font-size:14.5px;margin:4px 0 10px}
+  .job ul{padding-left:18px;color:#cdd9e8}
+  .job li{margin:6px 0;font-size:15.5px}
+  .job li::marker{color:var(--accent)}
+  .job p{color:var(--muted);font-size:15px}
+
+  .list{list-style:none}
+  .list li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:24px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15.5px;color:#cdd9e8}
+  .list li:last-child{border-bottom:none}
+  .list li b{font-family:var(--mono);font-weight:400;font-size:13px;color:var(--muted);padding-top:2px}
+  .list li small{display:block;color:var(--muted);font-size:14px}
+
+  .pubs{list-style:none;counter-reset:p}
+  .pubs li{position:relative;padding:12px 0 12px 44px;border-bottom:1px solid var(--line);font-size:15px;color:#cdd9e8;counter-increment:p}
+  .pubs li:last-child{border-bottom:none}
+  .pubs li::before{content:counter(p,decimal-leading-zero);position:absolute;left:0;top:13px;font-family:var(--mono);font-size:12px;color:var(--muted)}
+  .pubs b{color:var(--text);font-weight:600}
+  .pubs i{color:var(--accent2);font-style:italic}
+  .pubs .award{display:inline-block;margin-left:6px;font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;color:var(--accent);border:1px solid rgba(224,178,90,.5);padding:1px 7px;vertical-align:2px}
+  .pubs a{border-bottom:1px solid rgba(224,178,90,.5)}
+  .pubs a:hover{color:var(--accent)}
+
+  .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
+  .stack{display:flex;flex-wrap:wrap;gap:7px}
+  .stack span{font-family:var(--mono);font-size:12.5px;padding:5px 10px;border:1px solid var(--line);color:#cdd9e8}
+  .kv{display:grid;grid-template-columns:200px minmax(0,1fr);gap:8px 24px;font-size:15px}
+  .kv dt{color:var(--muted)}
+  .kv dd{color:#cdd9e8;margin-bottom:8px}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 50px;font-family:var(--mono);font-size:12px;color:var(--muted)}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+  footer a{color:var(--accent)}
+
+  @media (max-width:760px){
+    .wrap{padding:0 20px}
+    .comp,.two{grid-template-columns:1fr}
+    .job{grid-template-columns:1fr;gap:6px}
+    .list li{grid-template-columns:1fr;gap:2px}
+    .kv{grid-template-columns:1fr;gap:0}
+    .top .brand{display:none}
+    .top .wrap{justify-content:flex-start}
+  }
+
+  /* print: clean black on white */
+  @media print{
+    @page{margin:14mm 14mm}
+    body{background:#fff;color:#111;font-size:10.5pt}
+    body::before,.top,.toc,footer{display:none}
+    .wrap{max-width:none;padding:0}
+    header.hd{padding:0 0 10pt}
+    .hd h1{font-size:26pt;color:#111}
+    .hd h1 em,.comp h4{color:#111}
+    .hd .tag,.hd .contact,.hd .contact a{color:#333}
+    section{padding:12pt 0;border-top:1px solid #bbb;break-inside:auto}
+    h2{font-size:15pt;margin-bottom:10pt;color:#111}
+    h2 em{color:#111}
+    h3{color:#333;margin:12pt 0 6pt}
+    .comp{background:#bbb;border-color:#bbb}
+    .comp>div{background:#fff;padding:8pt}
+    .chips span,.stack span{border-color:#bbb;color:#222;padding:2pt 6pt}
+    .job{border-color:#ddd;break-inside:auto}
+    .list li,.pubs li,.job li,.job h4,.job .org{border-color:#ddd;color:#222;break-inside:avoid}
+    .job h4,.job .org,h2,h3{break-after:avoid}
+    .job{grid-template-columns:110pt 1fr;gap:12pt;padding:8pt 0}
+    .job .org,.pubs i{color:#333}
+    .job ul,.job li,.job p,.list li small,.when,.list li b,.kv dt,.kv dd,.pubs li::before{color:#222}
+    .pubs b{color:#000}
+    .pubs .award{color:#000;border-color:#000}
+    a{border:none!important}
+  }
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">Alon Ben-Ari<span>.</span></a>
+    <div class="actions">
+      <a class="btn" href="index.html">&larr; Home</a>
+      <button class="btn" type="button" id="printBtn">Print</button>
+      <a class="btn solid" href="https://github.com/alon-benari/Resume_CV/blob/main/AlonBenAriCoverCV20241031.pdf" target="_blank" rel="noopener">PDF</a>
+    </div>
+  </div>
+  <nav class="toc" aria-label="Resume sections">
+    <div class="wrap">
+      <a href="#competencies">Competencies</a>
+      <a href="#experience">Leadership</a>
+      <a href="#appointments">Appointments</a>
+      <a href="#education">Education</a>
+      <a href="#licensure">Licensure</a>
+      <a href="#patents">Patents</a>
+      <a href="#publications">Publications</a>
+      <a href="#presentations">Presentations</a>
+      <a href="#speaking">Speaking</a>
+      <a href="#skills">Skills</a>
+    </div>
+  </nav>
+</div>
+
+<header class="hd">
+  <div class="wrap">
+    <h1>Alon Ben-Ari, <em>MD, MSc</em></h1>
+    <p class="tag">Physician using data to enhance clinical outcomes, patient satisfaction and margins</p>
+    <div class="contact">
+      <a href="mailto:alon.benari@gmail.com">alon.benari@gmail.com</a>
+      <a href="https://github.com/alon-benari" target="_blank" rel="noopener">github.com/alon-benari</a>
+      <span>Sacramento, CA</span>
+    </div>
+  </div>
+</header>
+
+<section id="competencies">
+  <div class="wrap">
+    <h2>Core <em>competencies</em></h2>
+    <div class="comp">
+      <div><h4>Leadership</h4><div class="chips"><span>Digital care coordination</span><span>Telehealth</span><span>Omnichannel platforms</span><span>Clinical and business analytics</span><span>Consumer experience</span><span>Clinical practices</span><span>Clinical strategy</span><span>Care continuum</span></div></div>
+      <div><h4>Population health</h4><div class="chips"><span>Quality of care</span><span>Real world evidence</span><span>Biomarkers</span><span>Therapeutics</span><span>Clinical trials</span></div></div>
+      <div><h4>Digital health</h4><div class="chips"><span>Clinical decision support</span><span>Product development</span><span>Data integration</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Leadership <em>experience</em></h2>
+    <div class="job">
+      <div class="when">2017 to present</div>
+      <div>
+        <h4>Chief Medical Information Officer<br>Associate Chief of Staff for Clinical Informatics</h4>
+        <div class="org">VA Northern California Health Care System, Sacramento, CA</div>
+        <ul>
+          <li>Led the health care system's telehealth program serving 100,000 patients. Architected a one-stop, customer-oriented web kiosk for staff. Coordinated staffing with primary and specialty care, and managed training, certification and equipment maintenance schedules.</li>
+          <li>Designed, implemented and deployed an omnichannel scheduling application: 4-fold increase in same-day scheduling, saving 500 staff hours a month at the call center.</li>
+          <li>Architected a telehealth chatbot supporting the initial telehealth visit, deployed nationally.</li>
+          <li>Built a patient-facing pre-operative tool on enterprise-grade authentication, with a parallel clinician-facing graphical web tool. Patented.</li>
+          <li>Built and deployed the first pharmacy curbside medication pickup tool in the VA, used by more than 10,000 patients at the peak of COVID-19.</li>
+          <li>Supported mass vaccination events by simulating the operation, building the staffing model and optimizing queues: daily capacity raised to more than 700 doses.</li>
+          <li>Implemented a comprehensive COVID-19 reporting system for patients and staff.</li>
+          <li>Oversee the funding allocation model for the health care system.</li>
+          <li>Chair, Clinical Informatics Committee and Data Governance. Co-Chair, resource allocation funding committee. Co-Chair, regional (VISN 21) Data Governance. Chair, Telehealth Advisory Subcommittee. Chief of Telehealth.</li>
+          <li>Voting member, Veterans Health Administration Data Governance Council, a VA Central Office council reporting to the VA board of governors.</li>
+          <li>Voting member, Data Reporting Analytics Capability Management Board, a cross-agency board that authorizes enterprise data and analytics funding.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="job">
+      <div class="when">2015 to 2017</div>
+      <div>
+        <h4>Acting Chief Medical Information Officer</h4>
+        <div class="org">VA Puget Sound Health Care System, Seattle, WA</div>
+      </div>
+    </div>
+    <div class="job">
+      <div class="when">2013 to 2014</div>
+      <div>
+        <h4>Director, Medical Informatics Fellowship Program</h4>
+        <div class="org">VA Puget Sound Health Care System, Seattle, WA</div>
+        <p>Member, Seattle VA Informatics Committee, 2013 to 2016.</p>
+      </div>
+    </div>
+    <div class="job">
+      <div class="when">2012 to 2014</div>
+      <div>
+        <h4>Director of Regional Anesthesia, Department of Anesthesia</h4>
+        <div class="org">VA Puget Sound Health Care System, Seattle, WA</div>
+        <p>Implemented best practices in post-surgical acute pain.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="appointments">
+  <div class="wrap">
+    <h2>Academic and clinical <em>appointments</em></h2>
+    <h3>Academic</h3>
+    <ul class="list">
+      <li><b>2017 to now</b><span>Associate Professor, Department of Anesthesiology<small>University of California Davis School of Medicine, Sacramento, CA</small></span></li>
+      <li><b>2016</b><span>Co-Chair, Health Learning track<small>Hawaii International Conference on System Sciences (HICSS), an IEEE conference</small></span></li>
+      <li><b>2012 to 2016</b><span>Assistant Professor, Department of Anesthesiology and Pain Medicine<small>University of Washington School of Medicine, Seattle, WA</small></span></li>
+      <li><b>2008 to 2011</b><span>Instructor<small>University of Pittsburgh Medical Center (UPMC), Pittsburgh, PA</small></span></li>
+      <li><b>2006 to 2007</b><span>Instructor<small>Hadassah, Hebrew University Medical Center, Jerusalem, Israel</small></span></li>
+    </ul>
+    <h3>Clinical</h3>
+    <ul class="list">
+      <li><b>2017 to now</b><span>Staff Anesthesiologist, Department of Anesthesia<small>Sacramento VA Medical Center</small></span></li>
+      <li><b>2012 to 2017</b><span>Staff Anesthesiologist, Department of Anesthesia<small>Seattle VA Medical Center</small></span></li>
+      <li><b>2008 to 2011</b><span>Staff Anesthesiologist, Acute Interventional Postoperative Pain Service; Clinical Trials and Safety Co-Investigator<small>University of Pittsburgh Medical Center (UPMC), Pittsburgh, PA</small></span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <h2>Education and <em>training</em></h2>
+    <ul class="list">
+      <li><b>2014 to 2019</b><span>MSc, Biomedical Informatics<small>Stanford University School of Medicine, Stanford, CA</small></span></li>
+      <li><b>2007 to 2008</b><span>Fellowship, Regional Anesthesia and Acute Pain<small>University of Pittsburgh Medical Center (UPMC). Excellence in Research Award (top one percent)</small></span></li>
+      <li><b>2002 to 2007</b><span>Residency, Anesthesiology and Critical Care Medicine<small>Hadassah, Hebrew University Hospital, Jerusalem. Young Researcher Award for Residents (top one percent). Led development of a therapeutic tissue engineering technology, resulting in a successful feasibility trial of a patented fibrin technology for repairing a non-healing bone defect.</small></span></li>
+      <li><b>2001 to 2002</b><span>Clinical Internship<small>Hadassah, Hebrew University Medical Center, Jerusalem, Israel</small></span></li>
+      <li><b>1997 to 2000</b><span>Doctor of Medicine, cum laude<small>Technion, Israel Institute of Technology</small></span></li>
+      <li><b>1994 to 1997</b><span>BSc, cum laude<small>Technion, Israel Institute of Technology</small></span></li>
+      <li><b>1991 to 1992</b><span>Programmer<small>Israeli Army Center of Computing and Information Systems</small></span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="licensure">
+  <div class="wrap">
+    <h2>Licensure and <em>certification</em></h2>
+    <ul class="list">
+      <li><b>2009 to now</b><span>Unrestricted medical license, Pennsylvania</span></li>
+      <li><b>2002 to now</b><span>Unrestricted medical license, Israel</span></li>
+      <li><b>2008 to now</b><span>Specialist in Anesthesia, Israel Board of Anesthesia</span></li>
+      <li><b>2007 to now</b><span>Diploma, European Academy of Anaesthesiology (DEAA)</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="patents">
+  <div class="wrap">
+    <h2>Patents and <em>preprints</em></h2>
+    <div class="two">
+      <div>
+        <h3>Patents</h3>
+        <ul class="list">
+          <li><b>2022</b><span>Secure Computer-Based Pre-Operative Assessment</span></li>
+          <li><b>2023</b><span>Methods and apparatuses for estimating access to care times across a referral network in a healthcare system</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Preprints</h3>
+        <ul class="pubs">
+          <li><a href="https://www.preprints.org/manuscript/202410.0182/v1" target="_blank" rel="noopener">AI Agents in Healthcare</a>. <i>Preprints.org</i>, 2024.</li>
+          <li><a href="https://www.medrxiv.org/content/10.1101/2024.11.06.24316731v1" target="_blank" rel="noopener">Scaling Laws in Referral Networks</a>. <i>medRxiv</i>, 2024.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="publications">
+  <div class="wrap">
+    <h2><em>Publications</em></h2>
+    <h3>Peer reviewed</h3>
+    <ol class="pubs">
+      <li>Starr J., Rozet I., <b>Ben-Ari A.</b> A Risk Calculator Using Preoperative Opioids for Prediction of Total Knee Revision Arthroplasty. <i>The Clinical Journal of Pain</i>. 2018;34(4):328-331.</li>
+      <li>Lee A.T., Gagnidze A., Pan S.R., Sookplung P., Nair B., Newman S.F., <b>Ben-Ari A.</b>, Zaky A., Cain K., Vavilala M.S., Rozet I. Preoperative Low-Dose Aspirin Exposure and Outcomes After Emergency Neurosurgery for Traumatic Intracranial Hemorrhage in Elderly Patients. <i>Anesthesia &amp; Analgesia</i>. 2017;125(2):514-520.</li>
+      <li>Baciewicz A.M., Lee C., <b>Ben-Ari A.</b>, Kim H., Lee A.T. Intravenous Tissue Plasminogen Activator Administration for Ischemic Stroke 1 Hour After Epidural Catheter Removal: A Case Report. <i>A&amp;A Case Reports</i>. 2017.</li>
+      <li><b>Ben-Ari A.</b>, Chansky H., Rozet I. Preoperative Opioid Use Is Associated with Early Revision After Total Knee Arthroplasty. <i>Journal of Bone and Joint Surgery</i>. 2017;99(1):1-9.</li>
+      <li><b>Ben-Ari A.</b>, Hammond K.W. Text Mining the EMR for Modeling and Predicting Suicidal Behavior among US Veterans of the 1991 Persian Gulf War. <i>48th Hawaii International Conference on System Sciences (HICSS)</i>. 2015:3168-3175. doi:10.1109/HICSS.2015.382 <span class="award">Best paper</span></li>
+      <li>Hammond K.W., <b>Ben-Ari A.</b>, Laudry R.J., Boyko E., Samore M.H. The Feasibility of Using Large Scale Text Mining to Detect Adverse Childhood Experiences in a VA-Treated Population. <i>Journal of Traumatic Stress</i>. 2015;28(6):505-514.</li>
+      <li><b>Ben-Ari A.</b>, Moreno M., Chelly J.E., Bigeleisen P.E. Ultrasound-Guided Paravertebral Block Using an Intercostal Approach. <i>Anesthesia &amp; Analgesia</i>. 2009;109(5):1691-1694.</li>
+      <li><b>Ben-Ari A.</b>, Joshi R., Chelly J.E. Ultrasound Localization of the Sacral Plexus Using a Parasacral Approach. <i>Anesthesia &amp; Analgesia</i>. 2009;108(6):1977-1980.</li>
+      <li><b>Ben-Ari A.</b>, Rivkin R., Frishman M., Gaberman E., Levdansky L., Gorodetsky R. Isolation and Implantation of Bone Marrow-Derived Mesenchymal Stem Cells with Fibrin Micro Beads to Repair a Critical-Size Bone Defect in Mice. <i>Tissue Engineering Part A</i>. 2009;15(9):2537-2546.</li>
+      <li>Rivkin R., <b>Ben-Ari A.</b>, Gorodetsky R. High Yield Isolation, Expansion and Differentiation of Murine Bone Marrow Derived Mesenchymal Stem Cells Using Fibrin Microbeads (FMB). <i>Cloning and Stem Cells</i>. 2007;9(2):157-175.</li>
+      <li>Szalat S., Gershkovich P., <b>Ben-Ari A.</b>, Shaish A., Liberman Y., Boutboul E., Gotkine M., Hoffman A., Harats D., Leitersdorf E., Meiner V. Rifampicin-Induced CYP3A4 Activation in CTX Patients Cannot Replace Chenodeoxycholic Acid Treatment. <i>Biochimica et Biophysica Acta</i>. 2007;1771(7):839-844.</li>
+      <li>Lewis M.C., Nevo I., Paniagua M.A., <b>Ben-Ari A.</b>, Pretto E., Eisdorfer S., Davidson E., Matot I., Eisdorfer C. Uncomplicated General Anesthesia in the Elderly Results in Cognitive Decline: Does Cognitive Decline Predict Morbidity and Mortality? <i>Medical Hypotheses</i>. 2007;68(3):484-492.</li>
+      <li><b>Ben-Ari A.</b>, Elinav E., Elami A., Matot I. Off-Pump Coronary Artery Bypass Grafting in a Patient with Child Class C Liver Cirrhosis Awaiting Liver Transplantation. <i>British Journal of Anaesthesia</i>. 2006;97(4):468-472.</li>
+      <li>Shimony N., Gorodetsky R., Marx G., Gal D., Rivkin R., <b>Ben-Ari A.</b>, Landsman A., Haviv Y.S. Fibrin Microbeads (FMB) as a 3D Platform for Kidney Gene and Cell Therapy. <i>Kidney International</i>. 2006;69(3):625-633.</li>
+    </ol>
+    <h3>Reviews</h3>
+    <ol class="pubs">
+      <li><b>Ben-Ari A.</b>, Lewis M.C., Davidson E. Chronic Administration of Ketamine for Analgesia. <i>Journal of Pain &amp; Palliative Care Pharmacotherapy</i>. 2007;21(1):7-14.</li>
+      <li><b>Ben-Ari A.</b>, Davidson E. Ketamine for Chronic Pain. <i>The Israeli Journal of Symptoms and Pain Control</i>. 2006;16:16-23.</li>
+      <li>Pawar R., <b>Ben-Ari A.</b>, Domb A.J. Protein and Peptide Parenteral Controlled Delivery. <i>Expert Opinion on Biological Therapy</i>. 2004;4(8):1203-1212.</li>
+    </ol>
+    <h3>Book chapters</h3>
+    <ol class="pubs">
+      <li>Bigeleisen P.E., <b>Ben-Ari A.</b>, Fanelli A., Ghisi D. Ultrasound Guided Thoracic Paravertebral, Pectoralis and Serratus Anterior Blocks. In: Bigeleisen P.E., ed. <i>Ultrasound-Guided Regional Anesthesia and Pain Medicine</i>. Wolters Kluwer; 2015.</li>
+      <li><b>Ben-Ari A.</b>, Ben-David B. Ultrasound Guided Parasacral Block. In: Bigeleisen P.E., ed. <i>Ultrasound Guided Regional Anesthesia and Pain Medicine</i>. LWW; 2009:120-122.</li>
+      <li>Bigeleisen P.E., <b>Ben-Ari A.</b> Ultrasound Guided Thoracic Paravertebral Nerve Block. In: Bigeleisen P.E., ed. <i>Ultrasound Guided Regional Anesthesia and Pain Medicine</i>. LWW; 2009:150-155.</li>
+    </ol>
+    <h3>Pending work</h3>
+    <ol class="pubs">
+      <li><b>Ben-Ari A.</b>, Carney K., Cahill W., Tu S.P. Massive Vaccination Events: A Simulation Approach to Optimize Flow and Staffing Model.</li>
+      <li><b>Ben-Ari A.</b>, George H., Bigeleisen P.E. Scaling Laws and Self-Similarity in Outpatient Referral Networks: A Veterans Health Administration Wide Study Employing Network Analysis.</li>
+      <li><b>Ben-Ari A.</b>, Bigeleisen P.E. Optimizing Referral Networks: An Agent-Based Simulation Approach to the Problem of Access to Care.</li>
+    </ol>
+    <h3>Published software</h3>
+    <ol class="pubs">
+      <li><b>Ben-Ari A.</b> Abstraction of Generic Opioid Drug Names and Dosages from Full Text Prescription Records. <a href="https://github.com/alon-benari" target="_blank" rel="noopener">GitHub</a>, 2014.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="presentations">
+  <div class="wrap">
+    <h2>Conference <em>presentations</em></h2>
+    <ol class="pubs">
+      <li>Starr J., <b>Ben-Ari A.</b> A Risk Calculator Incorporating Preoperative Opioid Use to Predict Total Knee Arthroplasty Revision. <i>American Society of Anesthesiologists (ASA)</i>, 2016.</li>
+      <li>Starr J., <b>Ben-Ari A.</b> Variation in Opioid Prescribing Patterns Before Total Knee Arthroplasty in Veterans Affairs Patients. <i>American Society of Anesthesiologists (ASA)</i>, 2016.</li>
+      <li><b>Ben-Ari A.</b>, Hammond K.W. Text Mining the EMR for Modeling and Predicting Suicidal Behavior among US Veterans of the 1991 Persian Gulf War. <i>Hawaii International Conference on System Sciences (HICSS)</i>, Kauai, HI, 2015. <span class="award">Best paper, IT in Healthcare track</span></li>
+      <li><b>Ben-Ari A.</b>, Rozet I. Chronic Preoperative Opioids Are Associated with Early Knee Revision in Patients Undergoing Knee Replacement. <i>American Society of Anesthesiologists (ASA)</i>, New Orleans, LA, 2014.</li>
+      <li><b>Ben-Ari A.</b>, Hammond K.W. Adverse Childhood Experiences and Adult Illness in Gulf War Veterans. <i>American Medical Informatics Association (AMIA)</i>, Washington, DC, 2013.</li>
+      <li><b>Ben-Ari A.</b>, Chelly J.E. Different Opioids' Impact on PCA Pattern of Usage. <i>Association of University Anesthesiologists</i>, Philadelphia, PA, 2011.</li>
+      <li><b>Ben-Ari A.</b>, Marr L. Role of Continuous Peripheral Nerve Blocks (cPNB) in the Incidence of Post-Operative Nausea and Vomiting in Major Joint Replacement: A Bayesian Approach to Retrospective Analysis. <i>European Society of Anaesthesiology</i>, Amsterdam, 2011.</li>
+      <li><b>Ben-Ari A.</b>, Marr L. Modeling Opioid Hydromorphone ED50 in Surgical Patients for Postoperative Pain, and Quantifying the Pharmacological Effect of a Nerve Block. <i>Italian Society of Anesthesiology</i>, Parma, Italy, 2010.</li>
+      <li><b>Ben-Ari A.</b>, Chelly J.E., Williams J.P. Defining a Quantitative Clinical Phenotype Using Stochastic Modeling. <i>Association of University Anesthesiologists</i>, Denver, CO, 2010.</li>
+      <li>Ghisi D., <b>Ben-Ari A.</b> Determining Placement Accuracy of Continuous Bilateral Paravertebral Catheters: A Comparison Between Ultrasound Guidance and Blind Technique. <i>American Society of Regional Anesthesia</i>, Toronto, 2010.</li>
+      <li><b>Ben-Ari A.</b>, Ruttum D., Bigeleisen P.E. Ultrasound Guided Suprascapular Nerve Block in the Supraclavicular Fossa. <i>American Society of Regional Anesthesia</i>, Toronto, 2010.</li>
+      <li><b>Ben-Ari A.</b>, Shik V., Chelly J.E. Two Unilateral Continuous Thoracic Paravertebral Blocks for the Pain Management of Extensive Rib Fractures. <i>American Society of Regional Anesthesia</i>, Toronto, 2010.</li>
+      <li>Wilson S., <b>Ben-Ari A.</b> Placement of Peripheral Nerve Catheters for Lower Extremity Amputation in a Patient with a History of Surgical Revascularization: An Indication for Ultrasound. <i>American Society of Regional Anesthesia</i>, Toronto, 2010.</li>
+      <li><b>Ben-Ari A.</b>, Belfer I., Dai F., Chelly J.E. Quantitative Sensory Testing (QST) and Clinical Variables in Total Knee Arthroplasty in Patients with Continuous Peripheral Nerve Blocks. <i>6th Congress of the European Federation of IASP Chapters (EFIC)</i>, Lisbon, 2009.</li>
+      <li><b>Ben-Ari A.</b>, Belfer I., Dai F., Chelly J.E. Low Dose Continuous Femoral Blocks Do Not Impact Quadriceps Strength After Knee Arthroplasty. <i>American Society of Anesthesiologists (ASA)</i>, New Orleans, 2009.</li>
+      <li><b>Ben-Ari A.</b>, Belfer I., Dai F., Chelly J.E. Quantitative Measurement of Quadriceps Muscle Function Following Major Orthopedic Surgery. <i>American Society of Regional Anesthesia</i>, Phoenix, 2009.</li>
+      <li><b>Ben-Ari A.</b>, Moreno G.M., Bigeleisen P.E., Chelly J.E. Ultrasound Guided Continuous Approach to the Paravertebral Space. <i>International Anesthesia Research Society</i>, San Diego, 2009.</li>
+      <li><b>Ben-Ari A.</b>, Uskova A., Rama J., Chelly J.E. Ultrasound Guided Sciatic Nerve Block Using the Parasacral Approach: Description of Technique. <i>American Society of Anesthesiologists (ASA)</i>, Orlando, 2008.</li>
+      <li><b>Ben-Ari A.</b>, Bigeleisen P.E., Chelly J.E. Antero-Medial Ultrasound Guided Approach to a Sciatic Nerve Block. <i>American Society of Anesthesiologists (ASA)</i>, Orlando, 2008.</li>
+      <li><b>Ben-Ari A.</b>, Frishman M., Rivkin R., Levdansky L., Gaberman Y., Gorodetsky R. Using Fibrin Micro Beads (FMB) for Isolation, Differentiation and In-Vivo Implantation of Mouse Mesenchymal Stem Cells in a Model of Ectopic Bone Formation and Repair of Critical Size Bone Defect. <i>Symposia in Tissue Engineering and Developmental Biology</i>, Utah, 2007.</li>
+      <li>Rivkin R., <b>Ben-Ari A.</b>, Levdansky L., Gaberman E., Hotovely A.S., Marx G., Gorodetsky R. Fibrin Microbeads (FMB) for Isolation, Differentiation and Implantation of Bone Marrow-Derived Mouse Mesenchymal Stem Cells. <i>International Workshop on Stem Cells and Calcified Tissues</i>, Tel Aviv, 2006.</li>
+      <li><b>Ben-Ari A.</b>, Rivkin R., Levdansky L., Gaberman E., Solomon A.H., Marx G., Gorodetsky R. Isolation, Differentiation and In-Vivo Implantation of Osteogenic and Chondrogenic Cells Derived from Mouse Mesenchymal Stem Cells Using Fibrin Micro Beads (FMB). <i>20th International Congress of the Israeli Society of Anesthesiologists</i>, Tel Aviv, 2005.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="speaking">
+  <div class="wrap">
+    <h2>Invited speaker and <em>workshops</em></h2>
+    <ul class="list">
+      <li><b>Nov 2024</b><span>AIMed, Orlando, FL</span></li>
+      <li><b>Feb 2024</b><span>Silicon Valley Cybersecurity Summit</span></li>
+      <li><b>Dec 2023</b><span>National Healthcare CMO Conference, Dallas, TX</span></li>
+      <li><b>Sep 2023</b><span>Optimizing Referral Networks: An Agent-Based Simulation Approach to the Problem of Access to Care<small>TEDxVeteransAffairs, Orlando</small></span></li>
+      <li><b>Aug 2023</b><span>AI Power for Provider Tech Success<small>Ai4, Las Vegas, NV</small></span></li>
+      <li><b>2023</b><span>Cybersecurity Summit, Healthcare and Pharma, Santa Clara, CA</span></li>
+      <li><b>2023</b><span>Healthcare Tech National Flagship Summit, Phoenix, AZ</span></li>
+      <li><b>Nov 2016</b><span>From Computer Science to Bedside, a Clinician's Perspective<small>Keynote, Digital Health Track, Seattle Startup Week</small></span></li>
+      <li><b>May 2015</b><span>Data Mining: Finding New Gold<small>Think Tech Hawaii, Honolulu</small></span></li>
+      <li><b>May 2014</b><span>Suicidal Behavior in OEF/OIF Veterans: From Text Mining Through Machine Learning to Social Network Analysis<small>UC Davis Department of Informatics, Sacramento</small></span></li>
+      <li><b>Oct 2013</b><span>Ultrasound Guided Peripheral Nerve Blocks Workshop<small>Hebrew University, Department of Anesthesia, Jerusalem</small></span></li>
+      <li><b>Oct 2010</b><span>Ultrasound Guided Peripheral Nerve Blocks Workshop<small>American Society of Anesthesiologists, New Orleans</small></span></li>
+      <li><b>Nov 2008</b><span>Ultrasound Guided Peripheral Nerve Blocks Workshop<small>5th Annual UPMC Pain Management Symposium, Farmington, PA</small></span></li>
+      <li><b>Apr 2008</b><span>Lower Extremity Peripheral Nerve Blocks<small>4th Regional Anesthesia and Hemostasis Symposium, Farmington, PA</small></span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Technical <em>skills</em> and languages</h2>
+    <dl class="kv">
+      <dt>Programming</dt><dd><div class="stack"><span>Python</span><span>C#</span><span>JavaScript</span></div></dd>
+      <dt>Web and mobile</dt><dd><div class="stack"><span>ASP.NET</span><span>Xamarin</span><span>Flask</span><span>Django</span><span>jQuery</span></div></dd>
+      <dt>Databases</dt><dd><div class="stack"><span>SQL</span><span>Pig</span><span>RDF/SPARQL</span><span>Neo4j</span><span>Apache Spark</span><span>MongoDB</span></div></dd>
+      <dt>Statistics and analysis</dt><dd><div class="stack"><span>R</span><span>Python</span><span>Excel</span></div></dd>
+      <dt>Simulation</dt><dd><div class="stack"><span>NetLogo</span><span>Mesa</span><span>SimPy</span><span>Agent-based modeling</span></div></dd>
+      <dt>Operating systems</dt><dd><div class="stack"><span>Linux/Unix</span><span>Windows</span></div></dd>
+      <dt>Reporting</dt><dd><div class="stack"><span>LaTeX</span><span>Word</span><span>PowerPoint</span><span>Excel</span></div></dd>
+      <dt>Citizenship</dt><dd>USA, Canada, EU, Israel</dd>
+      <dt>Languages</dt><dd>English, French, Arabic, Hebrew</dd>
+    </dl>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; Alon Ben-Ari, MD, MSc</span>
+    <a href="index.html">&larr; Back to home</a>
+  </div>
+</footer>
+
+<script>
+{
+  const b = document.getElementById('printBtn');
+  b.addEventListener('click', () => { try { window.print(); } catch (e) {} });
+}
+</script>
+</body>
+</html>
